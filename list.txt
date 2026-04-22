@@ -1,0 +1,27 @@
+p1. write an algorithm, draw a flowchart and develop a java program to display hello world
+p2. write an algorithm, draw a flowchart and develop a java program to perform addition, subtraction, multiplication, and division using switch case statement
+p3. write an algorithm, draw a flowchart and develop a java program to find the factorial of a given number
+p4. write an algorithm, draw a flowchart and develop a java program to display the following pattern.
+     *
+     **
+    ***
+    ****
+   *****
+p5. Write an algorithm, draw a flowchart and develop a java program to convert decimal numbers into binary number
+
+p6. write an algorithm, draw a flowchart and develop a java program to calculate area of rectangle using constructor.
+
+p7. write an algorithm, draw a flowchart and write a java program to demonstrate method overloading
+
+p8. write an algorithm, draw a flowchart and develop a java program to find even, odd and factorial of a number by using inheritance.
+
+p9. write an algorithm, draw a flow chart and develop a java program to demonstrate the interface.
+
+p10. Write an algorithm, draw a flowchart and develop a java program to learn the use of single dimensional array by defining the array dynamically.
+
+p11. write an algorithm, draw a flowchart and develop a java program to create your own exception types to handle situations specific to your application (Hint := define a subclass of Exception which itself is a subclass of throwable)
+
+p12. write an algorithm, draw a flowchart and develop a java program to create URL object, create an URL connection using the openConnection() method and then use it examine the different components of the URL and content.
+
+p13. Write an algorithm, draw a flowchart and develop a java program to demonstrate multithread communication by implementing synchronization among threads among threads (Hint:- You can implement a simple producer and problem.)
+
